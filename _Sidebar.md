@@ -8,7 +8,7 @@
    - [2. Problem Definition](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Problem-definition)
    - [3. Stakeholders & Goals](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Stakeholders-&-Goals)
    - [4. Success Criteria](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.-Success-Criteria)
-   - [Assumptions & Hypotheses]()
+   - [5. Assumptions & Hypotheses](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-Assumptions-&-Hypotheses)
    - [Current State (AS IS)]()
    - [Pain Points]()
    - [Opportunities]()
