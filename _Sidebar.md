@@ -14,7 +14,7 @@
    - [8. Opportunities](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Opportunities)
    - [9. Risks & Unknowns](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-Risks-&-Unknowns)
    - [10. Constraints](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/10.-Constraints)
-   - [Domain Glossary]()
+   - [11. Domain Glossary](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/11.-Domain-Glossary)
    - [High-Level Architecture Landscape]()
    - [Decision Log]()
  - [Solution Design](Solution-Design)
