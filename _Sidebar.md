@@ -6,7 +6,6 @@
  - [Discovery](Discovery)
    - [1. Business Context](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Business-Context)
    - [2. Problem Definition](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Problem-definition)
-   - [Business Context]()
    - [Stakeholders & Goals]()
    - [Success Criteria]()
    - [Assumptions & Hypotheses]()
