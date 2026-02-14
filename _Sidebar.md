@@ -10,7 +10,7 @@
    - [4. Success Criteria](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.-Success-Criteria)
    - [5. Assumptions & Hypotheses](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-Assumptions-&-Hypotheses)
    - [Current State (AS IS)]()
-   - [Pain Points]()
+   - [7. Pain Points](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-Pain-Points)
    - [Opportunities]()
    - [Risks & Unknowns]()
    - [Constraints]()
