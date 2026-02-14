@@ -6,4 +6,4 @@
  - [Discovery](Discovery)
    - [1. Business Context](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Business-Context)
    - [2. Use Case diagram](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Use-Case-diagram)
-   - [3. BPMN diagrams](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-BPMN-diagrams)
+   - [3. Key business processes](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Key-business-processes)
