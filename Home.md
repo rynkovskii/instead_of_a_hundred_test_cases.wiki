@@ -6,8 +6,8 @@ Using this fictional service as an example, I demonstrate my system analysis ski
 
 ## Scope / Constraints
 
-**Scope** <br>
-This knowledge base describes a simplified model of a pizza ordering service created solely for demonstration purposes. It covers the full order lifecycle — from user request to delivery. The primary focus is on requirements structuring, domain modeling, and documenting interactions between system components.
+**Scope**
+<br>This knowledge base describes a simplified model of a pizza ordering service created solely for demonstration purposes. It covers the full order lifecycle — from user request to delivery. The primary focus is on requirements structuring, domain modeling, and documenting interactions between system components.
 
 **Constraints**
 * The system model is intentionally simplified and does not reflect all production-level realities
