@@ -4,5 +4,4 @@
 
 ### Analysis
 - [Diagrams](Diagrams)
-  - [Use Case Diagram](Use-Case)
-  - [BPMN Diagram](Use-Case)
+  - [1. Use Case diagram](1. Use Case diagram)
