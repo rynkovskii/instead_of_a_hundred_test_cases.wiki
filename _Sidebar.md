@@ -12,7 +12,7 @@
    - [Current State (AS IS)]()
    - [7. Pain Points](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-Pain-Points)
    - [8. Opportunities](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Opportunities)
-   - [Risks & Unknowns]()
+   - [9. Risks & Unknowns](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-Risks-&-Unknowns)
    - [Constraints]()
    - [Domain Glossary]()
    - [High-Level Architecture Landscape]()
