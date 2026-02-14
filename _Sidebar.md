@@ -5,6 +5,7 @@
 ## Analysis
  - [Discovery](Discovery)
    - [1. Business Context](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Business-Context)
+
  - [Solution Design](Solution Design)
    - [2. Key participants and scenarios](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Key-participants-and-scenarios)
    - [3. Key business processes](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Key-business-processes)
