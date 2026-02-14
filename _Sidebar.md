@@ -11,7 +11,7 @@
    - [5. Assumptions & Hypotheses](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-Assumptions-&-Hypotheses)
    - [Current State (AS IS)]()
    - [7. Pain Points](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-Pain-Points)
-   - [Opportunities]()
+   - [8. Opportunities](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Opportunities)
    - [Risks & Unknowns]()
    - [Constraints]()
    - [Domain Glossary]()
