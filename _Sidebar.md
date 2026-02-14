@@ -10,6 +10,8 @@
    - [4. Success Criteria](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.-Success-Criteria)
    - [5. Assumptions & Hypotheses](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-Assumptions-&-Hypotheses)
    - [6. Current State (AS IS)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-Current-State-(AS-IS))
+     - [6.1. Order Placement flow]()
+     - [6.2. Order Processing flow]()
    - [7. Pain Points](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-Pain-Points)
    - [8. Opportunities](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Opportunities)
    - [9. Risks & Unknowns](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-Risks-&-Unknowns)
