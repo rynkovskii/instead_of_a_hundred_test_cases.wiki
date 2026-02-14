@@ -4,4 +4,5 @@
 
 ### Analysis
 - [Diagrams](Diagrams)
-  - [Use Case](Use-Case)
+  - [Use Case Diagram](Use-Case)
+  - [BPMN Diagram](Use-Case)
