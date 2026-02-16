@@ -25,6 +25,6 @@
    - [3. Decision Log](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Decision-Log)
  - [Solution Design](Solution-Design)
    - [2. Key participants and scenarios](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Key-participants-and-scenarios)
-   - [3. Key business processes](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Key-business-processes)
+   - [3. Key business processes (TO BE)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Key-business-processes-(TO-BE))
    - [4. Business Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.-Business-Requirements)
    - [5. User Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-User-Requirements)
