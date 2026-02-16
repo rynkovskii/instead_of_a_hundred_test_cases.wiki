@@ -21,13 +21,13 @@
  - [Requirements](Requirements)
    - [1. Business Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Business-Requirements)
    - [2. User Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-User-Requirements)
-   - [3. Functional Requirements]()
-   - [4. Non-Functional Requirements]()
+   - 3. Functional Requirements
+   - 4. Non-Functional Requirements
  - [Solution Design](Solution-Design)
    - [1. Key participants and scenarios](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Key-participants-and-scenarios)
    - [2. Key business processes (TO BE)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Key-business-processes-(TO-BE))
-     - [3.1. Order Placement flow]()
-     - [3.2. Order Processing flow]()
+     - 3.1. Order Placement flow
+     - 3.2. Order Processing flow
    - [3. High-Level Architecture Landscape](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/13.-High%E2%80%90Level-Architecture-Landscape)
    - Data Model
    - Interfaces
