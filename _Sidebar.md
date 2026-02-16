@@ -34,7 +34,7 @@
    - Integrations
    - State Models
    - Error Handling
-   - Technical Decisions
+   - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
  - [Governance](Governance)
    - [1. RACI](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-RACI)
    - [2. Communication & Escalation](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Communication-&-Escalation)
