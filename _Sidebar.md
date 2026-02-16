@@ -18,7 +18,7 @@
    - [10. Constraints](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/10.-Constraints)
    - [11. Domain Glossary](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/11.-Domain-Glossary)
    - [12.Vision & Scope]()
-   - [13. High-Level Architecture Landscape](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/14.-High%E2%80%90Level-Architecture-Landscape)
+   - [13. High-Level Architecture Landscape](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/13.-High%E2%80%90Level-Architecture-Landscape)
  - [Governance](Governance)
    - [1. RACI](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-RACI)
    - [2. Communication & Escalation](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Communication-&-Escalation)
