@@ -23,7 +23,7 @@
    - [2. Communication & Escalation](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Communication-&-Escalation)
    - [3. Decision Log](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Decision-Log)
  - [Solution Design](Solution-Design)
-   - [1. Key participants and scenarios](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Key-participants-and-scenarios)
+   - [1. Key participants and scenarios](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Key-participants-and-scenarios)
    - [2. Key business processes (TO BE)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Key-business-processes-(TO-BE))
      - [3.1. Order Placement flow]()
      - [3.2. Order Processing flow]()
