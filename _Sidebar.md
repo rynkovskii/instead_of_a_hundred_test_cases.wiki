@@ -18,10 +18,6 @@
    - [10. Constraints](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/10.-Constraints)
    - [11. Domain Glossary](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/11.-Domain-Glossary)
    - [12. Vision & Scope](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/12.-Vision-&-Scope)
- - [Governance](Governance)
-   - [1. RACI](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-RACI)
-   - [2. Communication & Escalation](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Communication-&-Escalation)
-   - [3. Decision Log](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Decision-Log)
  - [Requirements](Requirements)
    - [1. Business Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.-Business-Requirements)
    - [2. User Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-User-Requirements)
@@ -40,3 +36,7 @@
    - State Models
    - Error Handling
    - Technical Decisions
+ - [Governance](Governance)
+   - [1. RACI](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-RACI)
+   - [2. Communication & Escalation](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Communication-&-Escalation)
+   - [3. Decision Log](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Decision-Log)
