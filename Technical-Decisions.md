@@ -1,1 +1,3 @@
-tbd
+A formal Technical Decision Log is not maintained within this project because the solution is developed as a demonstration case with a single decision-maker. Architectural and analytical decisions are documented directly within relevant sections of this document.
+
+Maintaining a separate Technical Decision Log in this context would introduce artificial process overhead without providing additional traceability value.
