@@ -31,7 +31,7 @@
    - [3. High-Level Architecture Landscape](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/13.-High%E2%80%90Level-Architecture-Landscape)
    - Data Model
    - Interfaces
-   - Integrations
+   - [6. Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-Integrations)
    - State Models
    - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
