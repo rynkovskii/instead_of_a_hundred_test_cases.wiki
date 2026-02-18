@@ -23,6 +23,8 @@
    - [2. User Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-User-Requirements)
    - 3. Functional Requirements
    - 4. Non-Functional Requirements
+   - [5. User Stories]()
+   - 6. Tracebility Matrix
  - [Solution Design](Solution-Design)
    - [1. Key participants and scenarios](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Key-participants-and-scenarios)
    - [2. Key business processes (TO BE)]()
