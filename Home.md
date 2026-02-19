@@ -11,6 +11,8 @@ In interviews, I’ve been asked dozens of times:
 
 I’ve always found this question somewhat unusual, because in the EMEA market — especially in Russia — splitting analytical responsibilities between separate roles is more the exception than the norm. Still, unusual or not, it’s a question that demands a clear answer. And that’s exactly how the idea for this portfolio was born.
 
+----------
+
 Imagine a fully automated pizzeria: an artificial intelligence system receives an order through a mobile application, initiates the cooking process, notifies the customer about the preparation status, and then sends a command to a delivery robot to bring the pizza directly to the customer’s door.
 
 Using this fictional service as an example, I demonstrate my system analysis approach and the key artifacts I produce during product discovery and design. In this project, I show:
