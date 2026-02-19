@@ -2,7 +2,7 @@
 
 My name is Artem, and I work at the intersection of business and systems analysis.
 
-I specialize in translating ambiguous business ideas into structured system solutions. Over the years, I’ve worked with products where unclear requirements had real delivery impact which shaped my approach to analysis, documentation, and system design.
+I specialize in translating ambiguous business ideas into structured system solutions. Over the years, I’ve worked with products where unclear requirements had real delivery impact, which shaped my approach to analysis, documentation, and system design.
 
 In interviews, I’ve been asked dozens of times:
 
