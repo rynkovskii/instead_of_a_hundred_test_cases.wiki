@@ -21,7 +21,7 @@
  - [Requirements](Requirements)
    - [1. Business Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Business-Requirements)
    - [2. User Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-User-Requirements)
-   - 3. Functional Requirements
+   - [3. Functional Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Functional-Requirements)
    - 4. Non-Functional Requirements
    - [5. User Stories](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-User-Stories)
    - 6. Tracebility Matrix
