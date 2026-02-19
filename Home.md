@@ -14,3 +14,4 @@ Using this fictional service as an example, I demonstrate my system analysis app
 * How I decompose business needs into clear, testable requirements
 * Which diagrams I use at different stages
 * How I describe API contracts using multiple specification formats
+* How I experementing with different diagrams-as-a-code tools
