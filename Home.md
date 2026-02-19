@@ -1,6 +1,6 @@
 # Welcome to the 'Instead of a hundred test cases' wiki!
 
-My name is Artem, and I work at the intersection of business and systems analysis. In interviews, I’ve been asked dozens of times: 
+My name is Artem, and I work at the intersection of business and systems analysis. In interviews, I’ve been asked dozens of times: <br>  
 → “So are you a business analyst or a systems analyst?”  
 → “And what percentage are you technical?” <br> 
 
