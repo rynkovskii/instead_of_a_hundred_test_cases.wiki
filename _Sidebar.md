@@ -35,7 +35,7 @@
    - Data Model
    - Interfaces
    - [6. Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-Integrations)
-   - State Models
+   - [7. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-The-order-states-model)
    - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
  - [Governance](Governance)
