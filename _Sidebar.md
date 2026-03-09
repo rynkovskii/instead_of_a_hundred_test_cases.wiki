@@ -32,7 +32,7 @@
      - [2.1. Order Placement flow](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.1.-Order-Placement-flow)
      - [2.2. Order Processing flow](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.2.-Order-Processing-flow)
    - [3. High-Level Architecture Landscape](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/13.-High%E2%80%90Level-Architecture-Landscape)
-   - Data Model
+   - [4. Data Model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.-Data-Model)
    - [5. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-UI-(Beta))
    - [6. Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-Integrations)
    - [7. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-The-order-state-model)
