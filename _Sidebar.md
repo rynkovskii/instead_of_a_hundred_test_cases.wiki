@@ -33,7 +33,7 @@
      - [2.2. Order Processing flow](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.2.-Order-Processing-flow)
    - [3. High-Level Architecture Landscape](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/13.-High%E2%80%90Level-Architecture-Landscape)
    - [4. Data Model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.-Data-Model)
-     - [4.1. Table 'Customers']()
+     - [4.1. Table 'Customers'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.1.-Table-'Customers')
      - [4.2. Table 'Сustomer_addresses']()
      - [4.3. Table 'Сustomer_payment_methods']()
      - [4.4. Table 'Orders']()
