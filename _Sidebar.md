@@ -50,7 +50,7 @@
      - [4.15. Table 'Order_status_history'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.15.-Table-'Order_status_history')
    - [5. In-Memory Data Model]()
    - [6. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-UI-(Beta))
-   - [7. Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-Integrations)
+   - [7. Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-Integrations)
    - [8. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-The-order-state-model)
    - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
