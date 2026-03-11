@@ -59,7 +59,7 @@
      - [7.5. Google <-> Pizzalith]()
      - [7.6. Notifications <-> Pizzalith]()
      - [7.7. Support <-> Pizzalith]()
-   - [9. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-The-order-state-model)
+   - [9. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-The-order-state-model)
    - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
  - [Governance](Governance)
