@@ -52,7 +52,7 @@
    - [6. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-UI-(Beta))
    - [7. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-Mobile-App-API)
    - [8. External Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-External-Integrations)
-     - [8.1. Identity & Access]
+     - [8.1. Identity & Access](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.1.-Identity-&-Access)
      - [8.2. Payments]
      - [8.3. Robot Delivery]
      - [8.4. Maps & Geocoding]
