@@ -51,6 +51,13 @@
    - [5. In-Memory Data Model (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-In%E2%80%90Memory-Data-Model-(Beta))
    - [6. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-UI-(Beta))
    - [7. Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-Integrations)
+     - [7.1. Mobile App <-> Pizzalith]()
+     - [7.2. Auth0 <-> Pizzalith]()
+     - [7.3. Stripe <-> Pizzalith]()
+     - [7.4. Delivery Robot Orchestrator <-> Pizzalith]()
+     - [7.5. Google <-> Pizzalith]()
+     - [7.6. Notification providers <-> Pizzalith]()
+     - [7.7. Twilio Conversation <-> Pizzalith]()
    - [8. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-The-order-state-model)
    - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
