@@ -54,9 +54,9 @@
      - [7.1. Mobile App <-> Pizzalith]()
      - [7.2. Auth0 <-> Pizzalith]()
      - [7.3. Stripe <-> Pizzalith]()
-     - [7.4. Delivery Robot Orchestrator <-> Pizzalith]()
+     - [7.4. Delivery Robots <-> Pizzalith]()
      - [7.5. Google <-> Pizzalith]()
-     - [7.6. Notification providers <-> Pizzalith]()
+     - [7.6. Notifications <-> Pizzalith]()
      - [7.7. Twilio Conversation <-> Pizzalith]()
    - [8. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-The-order-state-model)
    - Error Handling
