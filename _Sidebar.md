@@ -52,12 +52,12 @@
    - [6. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-UI-(Beta))
    - [7. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-Mobile-App-API)
    - [8. External Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-External-Integrations)
-     - [8.1. Auth Provider]
-     - [8.2. Payment Provider]
-     - [8.3. Delivery Robot Platform]
-     - [8.4. Maps / Geocoding]
-     - [8.5. Notification Providers]
-     - [8.6. Support Platform]
+     - [8.1. Authentication & Authorization]
+     - [8.2. Payments]
+     - [8.3. Robot Delivery]
+     - [8.4. Maps & Geocoding]
+     - [8.5. Notifications]
+     - [8.6. Customer Support]
    - [9. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-The-order-state-model)
    - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
