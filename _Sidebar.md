@@ -52,12 +52,12 @@
    - [6. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-UI-(Beta))
    - [7. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-Mobile-App-API)
    - [8. External Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-External-Integrations)
-     - [7.2. Auth0 <-> Pizzalith]
-     - [7.3. Stripe <-> Pizzalith]
-     - [7.4. Delivery Robots <-> Pizzalith]
-     - [7.5. Google <-> Pizzalith]
-     - [7.6. Notifications <-> Pizzalith]
-     - [7.7. Support <-> Pizzalith]
+     - [7.2. Auth Provider <-> Pizzalith]
+     - [7.3. Payment Provider <-> Pizzalith]
+     - [7.4. Delivery Robot Platform <-> Pizzalith]
+     - [7.5. Maps / Geocoding <-> Pizzalith]
+     - [7.6. Notification Providers <-> Pizzalith]
+     - [7.7. Support Platform <-> Pizzalith]
    - [9. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-The-order-state-model)
    - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
