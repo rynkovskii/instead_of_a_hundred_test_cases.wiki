@@ -31,8 +31,9 @@
    - [2. Key business processes (TO BE)]()
      - [2.1. Order Placement flow](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.1.-Order-Placement-flow)
      - [2.2. Order Processing flow](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.2.-Order-Processing-flow)
-   - [3. High-Level Architecture Landscape](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/13.-High%E2%80%90Level-Architecture-Landscape)
-   - [4. Relational Data Model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.-Relational-Data-Model)
+   - [3. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-The-order-state-model)
+   - [4. High-Level Architecture Landscape](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.-High%E2%80%90Level-Architecture-Landscape)
+   - [5. Relational Data Model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-Relational-Data-Model)
      - [4.1. Table 'Customers'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.1.-Table-'Customers')
      - [4.2. Table 'Сustomer_addresses'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.2.-Table-'%D0%A1ustomer_addresses')
      - [4.3. Table 'Сustomer_payment_methods'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.3.-Table-'%D0%A1ustomer_payment_methods')
@@ -58,7 +59,6 @@
      - [8.4. Maps & Geocoding]
      - [8.5. Notifications]
      - [8.6. Customer Support]
-   - [9. The order state model](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-The-order-state-model)
    - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
  - [Governance](Governance)
