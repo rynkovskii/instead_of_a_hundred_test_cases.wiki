@@ -49,16 +49,16 @@
      - [4.13. Table 'Support_ticket_messages'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.13.-Table-'Support_ticket_messages')
      - [4.14. Table 'Support_agents'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.14.-Table-'Support_agents')
      - [4.15. Table 'Order_status_history'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.15.-Table-'Order_status_history')
-   - [5. In-Memory Data Model (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-In%E2%80%90Memory-Data-Model-(Beta))
-   - [6. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-UI-(Beta))
-   - [7. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-Mobile-App-API)
-   - [8. External Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-External-Integrations)
-     - [8.1. Identity & Access](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.1.-Identity-&-Access)
-     - [8.2. Payments]
-     - [8.3. Robot Delivery]
-     - [8.4. Maps & Geocoding]
-     - [8.5. Notifications]
-     - [8.6. Customer Support]
+   - [6. In-Memory Data Model (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-In%E2%80%90Memory-Data-Model-(Beta))
+   - [7. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-UI-(Beta))
+   - [8. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Mobile-App-API)
+   - [9. External Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-External-Integrations)
+     - [9.1. Identity & Access](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.1.-Identity-&-Access)
+     - [9.2. Payments]
+     - [9.3. Robot Delivery]
+     - [9.4. Maps & Geocoding]
+     - [9.5. Notifications]
+     - [9.6. Customer Support]
    - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
  - [Governance](Governance)
