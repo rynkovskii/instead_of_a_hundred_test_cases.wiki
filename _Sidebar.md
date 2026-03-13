@@ -59,6 +59,7 @@
      - [9.4. Maps & Geocoding]
      - [9.5. Notifications]
      - [9.6. Customer Support]
+   - [10. Integrations via Apache Kafka]
    - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
  - [Governance](Governance)
