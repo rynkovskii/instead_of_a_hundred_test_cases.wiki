@@ -56,7 +56,7 @@
      - [9.1. Identity & Access](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.1.-Identity-&-Access)
      - [9.2. Payments]
      - [9.3. Robot Delivery]
-     - [9.4. Maps & Geocoding]
+     - [9.4. Maps & Geocoding](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.4.-Maps-&-Geocoding)
      - [9.5. Status Notifications](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.5.-Status-Notifications)
      - [9.6. Email Notifications](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.6.-Email-Notifications)
      - [9.7. Customer Support]
