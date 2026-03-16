@@ -52,6 +52,7 @@
    - [6. In-Memory Data Model (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-In%E2%80%90Memory-Data-Model-(Beta))
    - [7. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-UI-(Beta))
    - [8. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Mobile-App-API)
+     - [Error Handling]
    - [9. External Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-External-Integrations)
      - [9.1. Identity & Access](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.1.-Identity-&-Access)
      - [9.2. Payments]
@@ -61,7 +62,6 @@
      - [9.6. Email Notifications](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.6.-Email-Notifications)
      - [9.7. Customer Support]
    - [10. Integrations via Apache Kafka]
-   - Error Handling
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
  - [Governance](Governance)
    - [1. RACI](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-RACI)
