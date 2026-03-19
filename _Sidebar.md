@@ -54,7 +54,7 @@
    - [8. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Mobile-App-API)
      - [Error Handling]
      - [How to store cart in cache]
-   - [9. External Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-External-Integrations)
+   - [9. Key Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-Key-Integrations)
      - [9.1. Identity & Access](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.1.-Identity-&-Access)
      - [9.2. Payments](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.2.-Payments)
      - [9.3. Robot Delivery]
