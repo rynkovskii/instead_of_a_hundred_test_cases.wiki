@@ -62,8 +62,8 @@
      - [9.5. Status Notifications](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.5.-Status-Notifications)
      - [9.6. Email Notifications](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.6.-Email-Notifications)
      - [9.7. Customer Support](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.7.-Customer-Support)
-     - [9.8. CRM, Pricing & Orders]
-     - [9.9. Automated Kitchen]
+     - [9.8. Automated Kitchen]
+     - [9.9. CRM, Pricing & Orders]
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
  - [Governance](Governance)
    - [1. RACI](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-RACI)
