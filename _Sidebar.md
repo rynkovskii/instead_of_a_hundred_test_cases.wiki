@@ -26,7 +26,7 @@
    - [5. Business Rules](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-Business-Rules)
    - [6. Tracebility Matrix](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-Tracebility-Matrix)
    - [7. User Stories](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-User-Stories)
- - [Solution Design](Solution-Design)
+ - Solution Design
    - [1. Key participants and scenarios](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Key-participants-and-scenarios)
    - [2. Key business processes (TO BE)]()
      - [2.1. Order Placement flow](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.1.-Order-Placement-flow)
