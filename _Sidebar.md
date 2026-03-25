@@ -65,7 +65,7 @@
      - [9.8. Automated Kitchen](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.8.-Automated-Kitchen)
      - [9.9. CRM](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.9.-CRM)
    - [Technical Decisions](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/Technical-Decisions)
- - [Governance](Governance)
+ - Governance
    - [1. RACI](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-RACI)
    - [2. Communication & Escalation](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Communication-&-Escalation)
    - [3. Decision Log](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Decision-Log)
