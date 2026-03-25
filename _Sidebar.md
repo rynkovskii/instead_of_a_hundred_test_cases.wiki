@@ -1,7 +1,6 @@
 # Navigation
 
 - [Home](Home)
-
 ##
  - Discovery
    - [1. Business Context](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Business-Context)
