@@ -51,7 +51,7 @@
    - [7. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-UI-(Beta))
    - [8. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Mobile-App-API)
      - [8.1. User Account](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.1.-User-Account)
-     - [Device]
+     - [8.2. Device](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.2.-Device)
      - [8.3. Profile](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.3.-Profile)
      - [Address]
      - [Payment Method]
