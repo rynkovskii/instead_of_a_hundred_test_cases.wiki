@@ -53,6 +53,9 @@
      - [8.1. User Account](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.1.-User-Account)
        - [8.1.1. **DELETE** user‐account](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.1.1.-DELETE--User-Account)
      - [8.2. Device](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.2.-Device)
+       - [8.2.1. **POST** /devices]
+       - [8.2.2. **POST** /devices/{deviceId}/refresh-token]
+       - [8.2.3. **DELETE** /devices/{deviceId}]
      - [8.3. Profile](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.3.-Profile)
      - [8.4. Address](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.-Address)
      - [8.5. Payment Method](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.-Payment-Method)
