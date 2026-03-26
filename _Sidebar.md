@@ -50,7 +50,7 @@
    - [6. In-Memory Data Model (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-In%E2%80%90Memory-Data-Model-(Beta))
    - [7. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-UI-(Beta))
    - [8. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Mobile-App-API)
-     - [User Account]
+     - [8.1. User Account](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.1.-User-Account)
      - [Device]
      - [Profile]
      - [Address]
