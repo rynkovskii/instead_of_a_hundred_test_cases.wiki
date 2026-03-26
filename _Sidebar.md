@@ -50,6 +50,15 @@
    - [6. In-Memory Data Model (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-In%E2%80%90Memory-Data-Model-(Beta))
    - [7. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-UI-(Beta))
    - [8. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Mobile-App-API)
+     - [User Account]
+     - [Device]
+     - [Profile]
+     - [Address]
+     - [Payment Method]
+     - [Product]
+     - [Order]
+     - [Promo Code]
+     - [Support Chat]
      - [Error Handling]
      - [How to store cart in cache]
    - [9. Key Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-Key-Integrations)
