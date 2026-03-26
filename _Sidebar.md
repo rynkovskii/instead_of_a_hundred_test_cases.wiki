@@ -59,8 +59,6 @@
      - [8.7. Order](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.-Order)
      - [8.8. Promo Code](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.8.-Promo-Code)
      - [8.9. Support Chat](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.9.-Support-Chat)
-     - [Error Handling]
-     - [How to store cart in cache]
    - [9. Key Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-Key-Integrations)
      - [9.1. Identity & Access](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.1.-Identity-&-Access)
      - [9.2. Payments](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.2.-Payments)
