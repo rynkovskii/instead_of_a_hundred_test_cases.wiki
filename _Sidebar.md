@@ -53,7 +53,7 @@
      - [8.1. User Account](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.1.-User-Account)
      - [8.2. Device](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.2.-Device)
      - [8.3. Profile](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.3.-Profile)
-     - [Address]
+     - [8.4. Address](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.-Address)
      - [8.5. Payment Method](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.-Payment-Method)
      - [8.6. Product](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.6.-Product)
      - [Order]
