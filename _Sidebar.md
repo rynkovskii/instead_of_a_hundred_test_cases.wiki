@@ -55,7 +55,7 @@
      - [8.3. Profile](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.3.-Profile)
      - [Address]
      - [8.5. Payment Method](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.-Payment-Method)
-     - [Product]
+     - [8.6. Product](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.6.-Product)
      - [Order]
      - [8.8. Promo Code](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.8.-Promo-Code)
      - [8.9. Support Chat](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.9.-Support-Chat)
