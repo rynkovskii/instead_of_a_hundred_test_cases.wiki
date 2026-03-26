@@ -57,12 +57,37 @@
        - [8.2.2. **POST** /devices/{deviceId}/refresh-token]
        - [8.2.3. **DELETE** /devices/{deviceId}]
      - [8.3. Profile](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.3.-Profile)
+       - [8.3.1. **GET** /profile]
+       - [8.3.2. **UPDATE** /profile]
      - [8.4. Address](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.-Address)
+       - [8.4.1. **POST** /addresses]
+       - [8.4.2. **GET** /addresses]
+       - [8.4.3. **GET** /addresses/{addressId}]
+       - [8.4.4. **PUT** /addresses/{addressId}]
+       - [8.4.5. **PATCH** /addresses/{addressId}/default]
+       - [8.4.6. **DELETE** /addresses/{addressId}]
      - [8.5. Payment Method](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.-Payment-Method)
+       - [8.5.1. **POST** /payment-methods]
+       - [8.5.2. **GET** /payment-methods]
+       - [8.5.3. **PATCH** /payment-methods/{paymentMethodId}/default]
+       - [8.5.4. **DELETE** /payment-methods/{paymentMethodId}]
      - [8.6. Product](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.6.-Product)
+       - [8.6.1. **GET** /products]
+       - [8.6.2. **GET** /products/{productId}]
      - [8.7. Order](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.-Order)
+       - [8.7.1. **POST** /orders/draft/validate]
+       - [8.7.2. **POST** /orders]
+       - [8.7.3. **GET** /orders]
+       - [8.7.4. **GET** /orders{orderId}]
+       - [8.7.5. **POST** /orders{orderId}/cancel]
+       - [8.7.6. **GET** /orders{orderId}/status]
+       - [8.7.7. **GET** /orders{orderId}/tracking]
+       - [8.7.8. **POST** /orders{orderId}/rating]
      - [8.8. Promo Code](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.8.-Promo-Code)
+       - [8.8.1. **POST** /support-chats/{chatId}/messages]
      - [8.9. Support Chat](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.9.-Support-Chat)
+       - [8.9.1. **POST** /support-chats/{chatId}/messages]
+       - [8.9.2. **GET** /support-chats/{chatId}/messages]
    - [9. Key Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-Key-Integrations)
      - [9.1. Identity & Access](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.1.-Identity-&-Access)
      - [9.2. Payments](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.2.-Payments)
