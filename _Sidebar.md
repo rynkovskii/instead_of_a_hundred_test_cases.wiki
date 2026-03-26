@@ -57,7 +57,7 @@
      - [8.5. Payment Method](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.-Payment-Method)
      - [Product]
      - [Order]
-     - [Promo Code]
+     - [8.8. Promo Code](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.8.-Promo-Code)
      - [Support Chat]
      - [Error Handling]
      - [How to store cart in cache]
