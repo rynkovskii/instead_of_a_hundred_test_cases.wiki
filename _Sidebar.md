@@ -84,7 +84,7 @@
        - [8.7.7. **GET** /orders{orderId}/tracking]
        - [8.7.8. **POST** /orders{orderId}/rating]
      - [8.8. Promo Code](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.8.-Promo-Code)
-       - [8.8.1. **POST** /support-chats/{chatId}/messages]
+       - [8.8.1. **POST** /promo-codes/validate]
      - [8.9. Support Chat](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.9.-Support-Chat)
        - [8.9.1. **POST** /support-chats]
        - [8.9.2. **POST** /support-chats/{chatId}/messages]
