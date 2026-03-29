@@ -87,7 +87,7 @@
        - [8.8.1. **POST** /promo-codes/validate](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.8.1.-POST--promo%E2%80%90codes-validate)
      - [8.9. Support Chat](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.9.-Support-Chat)
        - [8.9.1. **POST** /support-chats](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.9.1.-POST--support%E2%80%90chats)
-       - [8.9.2. **POST** /support-chats/{chatId}/messages]
+       - [8.9.2. **POST** /support-chats/{chatId}/messages](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.9.2.-POST--support%E2%80%90chats-%7BchatId%7D-messages)
        - [8.9.3. **GET** /support-chats/{chatId}/messages]
    - [9. Key Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-Key-Integrations)
      - [9.1. Identity & Access](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.1.-Identity-&-Access)
