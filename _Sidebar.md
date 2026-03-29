@@ -57,7 +57,7 @@
        - [8.2.2. **POST** /devices/{deviceId}/refresh-token](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.2.2.-POST--devices-%7BdeviceId%7D-refresh%E2%80%90token)
        - [8.2.3. **DELETE** /devices/{deviceId}](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.2.3.-DELETE--devices-%7BdeviceId%7D)
      - [8.3. Profile](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.3.-Profile)
-       - [8.3.1. **GET** /profile]
+       - [8.3.1. **GET** /profile](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.3.1.-GET--profile)
        - [8.3.2. **UPDATE** /profile]
      - [8.4. Address](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.-Address)
        - [8.4.1. **POST** /addresses]
