@@ -35,7 +35,7 @@
      - [5.1. Table 'Customers'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.1.-Table-'Customers')
      - [5.2. Table 'Сustomer_addresses'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.2.-Table-'%D0%A1ustomer_addresses')
      - [5.3. Table 'Сustomer_payment_methods'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.3.-Table-'%D0%A1ustomer_payment_methods')
-     - [5.4 Table 'Сustomer_devices']
+     - [5.4 Table 'Сustomer_devices'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.4-Table-'%D0%A1ustomer_devices')
      - [5.5. Table 'Orders'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.5.-Table-'Orders')
      - [5.6. Table 'Order_items'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.6.-Table-'Order_items')
      - [5.7. Table 'Menu_items'](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.7.-Table-'Menu_items')
