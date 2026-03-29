@@ -1,7 +1,7 @@
 # Navigation
 
 - [Home](Home)
- - Discovery
+ - Discovery Phase
    - [1. Business Context](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Business-Context)
    - [2. Problem Definition](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-Problem-definition)
    - [3. Stakeholders & Goals](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Stakeholders-&-Goals)
@@ -16,7 +16,7 @@
    - [10. Constraints](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/10.-Constraints)
    - [11. Domain Glossary](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/11.-Domain-Glossary)
    - [12. Vision & Scope](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/12.-Vision-&-Scope)
- - Requirements
+ - Requirements Engineering
    - [1. Business Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Business-Requirements)
    - [2. User Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/2.-User-Requirements)
    - [3. Functional Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Functional-Requirements)
