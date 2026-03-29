@@ -51,7 +51,7 @@
    - [7. UI (Beta)](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-UI-(Beta))
    - [8. Mobile App API](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.-Mobile-App-API)
      - [8.1. User Account](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.1.-User-Account)
-       - [8.1.1. **DELETE** user‐account](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.1.1.-DELETE--User-Account)
+       - [8.1.1. **DELETE** /user‐account](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.1.1.-DELETE--User-Account)
      - [8.2. Device](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.2.-Device)
        - [8.2.1. **POST** /devices](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.2.1.-POST--devices)
        - [8.2.2. **POST** /devices/{deviceId}/refresh-token]
