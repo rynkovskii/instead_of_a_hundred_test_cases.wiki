@@ -61,7 +61,7 @@
        - [8.3.1. **GET** /profile](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.3.1.-GET--profile)
        - [8.3.2. **PUT** /profile](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.3.2.-PUT--profile)
      - [8.4. Address](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.-Address)
-       - [8.4.1. **POST** /addresses]
+       - [8.4.1. **POST** /addresses](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.1.-POST--addresses)
        - [8.4.2. **GET** /addresses]
        - [8.4.3. **GET** /addresses/{addressId}]
        - [8.4.4. **PUT** /addresses/{addressId}]
