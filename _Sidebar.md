@@ -65,7 +65,7 @@
        - [8.4.2. **GET** /addresses](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.2.-GET--addresses)
        - [8.4.3. **GET** /addresses/{addressId}](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.3.-GET--addresses-%7BaddressId%7D)
        - [8.4.4. **PUT** /addresses/{addressId}](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.4.-PUT--addresses-%7BaddressId%7D)
-       - [8.4.5. **PATCH** /addresses/{addressId}/default]
+       - [8.4.5. **PATCH** /addresses/{addressId}/default](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.5.-PATCH--addresses-%7BaddressId%7D-default)
        - [8.4.6. **DELETE** /addresses/{addressId}]
      - [8.5. Payment Method](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.-Payment-Method)
        - [8.5.1. **POST** /payment-methods]
