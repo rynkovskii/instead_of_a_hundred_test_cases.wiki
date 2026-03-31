@@ -70,7 +70,7 @@
      - [8.5. Payment Method](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.-Payment-Method)
        - [8.5.1. **POST** /payment-methods](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.1.-POST--payment%E2%80%90methods)
        - [8.5.2. **GET** /payment-methods](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.2.-GET--payment%E2%80%90methods)
-       - [8.5.3. **PATCH** /payment-methods/{paymentMethodId}/default]
+       - [8.5.3. **PATCH** /payment-methods/{paymentMethodId}/default](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.3.-PATCH--payment%E2%80%90methods-%7BpaymentMethodId%7D-default)
        - [8.5.4. **DELETE** /payment-methods/{paymentMethodId}]
      - [8.6. Product](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.6.-Product)
        - [8.6.1. **GET** /products]
