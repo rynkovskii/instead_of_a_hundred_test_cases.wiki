@@ -68,7 +68,7 @@
        - [8.4.5. **PATCH** /addresses/{addressId}/default](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.5.-PATCH--addresses-%7BaddressId%7D-default)
        - [8.4.6. **DELETE** /addresses/{addressId}](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.4.6.-DELETE--addresses-%7BaddressId%7D)
      - [8.5. Payment Method](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.-Payment-Method)
-       - [8.5.1. **POST** /payment-methods]
+       - [8.5.1. **POST** /payment-methods](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.5.1.-POST--payment%E2%80%90methods)
        - [8.5.2. **GET** /payment-methods]
        - [8.5.3. **PATCH** /payment-methods/{paymentMethodId}/default]
        - [8.5.4. **DELETE** /payment-methods/{paymentMethodId}]
