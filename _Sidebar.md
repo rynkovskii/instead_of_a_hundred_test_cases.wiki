@@ -76,7 +76,7 @@
        - [8.6.1. **GET** /products](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.6.1.-GET--products)
        - [8.6.2. **GET** /products/{productId}](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.6.2.-GET--products-%7BproductId%7D)
      - [8.7. Order](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.-Order)
-       - [8.7.1. **POST** /orders/draft/validate]
+       - [8.7.1. **POST** /orders/draft/validate](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.1.-POST--orders-draft-validate)
        - [8.7.2. **POST** /orders]
        - [8.7.3. **GET** /orders]
        - [8.7.4. **GET** /orders{orderId}]
