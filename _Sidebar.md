@@ -82,7 +82,7 @@
        - [8.7.4. **GET** /orders{orderId}](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.4.-GET--orders%7BorderId%7D)
        - [8.7.5. **POST** /orders{orderId}/cancel](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.5.-POST--orders%7BorderId%7D-cancel)
        - [8.7.6. **GET** /orders{orderId}/status](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.6.-GET--orders%7BorderId%7D-status)
-       - [8.7.7. **GET** /orders{orderId}/tracking]
+       - [8.7.7. **GET** /orders{orderId}/tracking](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.7.-GET--orders%7BorderId%7D-tracking)
        - [8.7.8. **POST** /orders{orderId}/rating]
      - [8.8. Promo Code](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.8.-Promo-Code)
        - [8.8.1. **POST** /promo-codes/validate](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.8.1.-POST--promo%E2%80%90codes-validate)
