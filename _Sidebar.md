@@ -79,7 +79,7 @@
        - [8.7.1. **POST** /orders/draft/validate](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.1.-POST--orders-draft-validate)
        - [8.7.2. **POST** /orders](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.2.-POST--orders)
        - [8.7.3. **GET** /orders](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.3.-GET--orders)
-       - [8.7.4. **GET** /orders{orderId}]
+       - [8.7.4. **GET** /orders{orderId}](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.7.4.-GET--orders%7BorderId%7D)
        - [8.7.5. **POST** /orders{orderId}/cancel]
        - [8.7.6. **GET** /orders{orderId}/status]
        - [8.7.7. **GET** /orders{orderId}/tracking]
