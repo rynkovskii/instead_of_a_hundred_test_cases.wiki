@@ -91,7 +91,7 @@
        - [8.9.2. **POST** /support-chats/{chatId}/messages](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.9.2.-POST--support%E2%80%90chats-%7BchatId%7D-messages)
        - [8.9.3. **GET** /support-chats/{chatId}/messages](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.9.3.-GET--support%E2%80%90chats-%7BchatId%7D-messages)
      - [8.10. Retry Policy](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.10.-Retry-Policy)
-     - [8.11. Mobile App Cache]
+     - [8.11. Mobile App Cache](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/8.11.-Mobile-App-Cache)
    - [9. Key Integrations](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.-Key-Integrations)
      - [9.1. Identity & Access](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.1.-Identity-&-Access)
      - [9.2. Payments](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/9.2.-Payments)
