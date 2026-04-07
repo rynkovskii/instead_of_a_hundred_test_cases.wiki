@@ -22,7 +22,7 @@
    - [3. Functional Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/3.-Functional-Requirements)
    - [4. Non-Functional Requirements](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/4.-Non%E2%80%90Functional-Requirements)
    - [5. Business Rules](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/5.-Business-Rules)
-   - [6. Tracebility Matrix](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-Tracebility-Matrix)
+   - [6. Traceability Matrix](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/6.-Traceability-Matrix)
    - [7. User Stories](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/7.-User-Stories)
  - Solution Design
    - [1. Key participants and scenarios](https://github.com/rynkovskii/instead_of_a_hundred_test_cases/wiki/1.-Key-participants-and-scenarios)
